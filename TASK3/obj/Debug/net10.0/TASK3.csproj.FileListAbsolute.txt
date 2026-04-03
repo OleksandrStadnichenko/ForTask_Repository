@@ -1,0 +1,14 @@
+C:\Users\irisk\source\repos\task3\TASK3\bin\Debug\net10.0\TASK3.exe
+C:\Users\irisk\source\repos\task3\TASK3\bin\Debug\net10.0\TASK3.deps.json
+C:\Users\irisk\source\repos\task3\TASK3\bin\Debug\net10.0\TASK3.runtimeconfig.json
+C:\Users\irisk\source\repos\task3\TASK3\bin\Debug\net10.0\TASK3.dll
+C:\Users\irisk\source\repos\task3\TASK3\bin\Debug\net10.0\TASK3.pdb
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.AssemblyInfoInputs.cache
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.AssemblyInfo.cs
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.csproj.CoreCompileInputs.cache
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.dll
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\refint\TASK3.dll
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.pdb
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\TASK3.genruntimeconfig.cache
+C:\Users\irisk\source\repos\task3\TASK3\obj\Debug\net10.0\ref\TASK3.dll
